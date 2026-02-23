@@ -1,0 +1,13 @@
+build*/
+install*/
+.cache/
+compile_commands.json
+.venv
+.ruff_cache
+dist/
+__pycache__/
+*.egg-info/
+baseline/
+.pytest_cache/
+.benchmarks/
+Testing/
